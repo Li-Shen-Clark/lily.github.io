@@ -81,6 +81,11 @@ redirect_from:
           <p>Research on the relationship between passenger connectivity and wholesale vegetable price dispersion across Chinese cities.</p>
         </article>
         <article class="home-list__item">
+          <p class="home-list__meta">Working paper</p>
+          <h3><a href="{{ '/research/#bunbury-bypass' | relative_url }}">Bunbury Bypass and Petrol Pricing</a></h3>
+          <p>Station-level petrol prices and traffic counts document changes around a bypass opening in Western Australia.</p>
+        </article>
+        <article class="home-list__item">
           <p class="home-list__meta">Preprint</p>
           <h3><a href="{{ '/research/#population-agglomeration' | relative_url }}">Population Agglomeration and Spatial Reallocation</a></h3>
           <p>Geospatial evidence on how population concentration and settlement patterns changed across China.</p>

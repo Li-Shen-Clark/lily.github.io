@@ -29,6 +29,17 @@ With Kensuke Suzuki, Xiaocong Xu, and Junfu Zhang.
 
 ## Working papers and preprints
 
+<a id="bunbury-bypass"></a>
+### Traffic Diversion and Petrol Pricing around the Bunbury Bypass Opening
+
+*Working paper in progress.*
+
+**Research question.** How do changes in the routes motorists drive relate to retail petrol pricing and local competition?
+
+**Data and approach.** The study combines 797,027 station-day FuelWatch prices across Western Australia with hourly traffic detector counts and historical station access records for the Bunbury area. It checks pre-opening price patterns and prior holiday periods and examines road openings in Albany and Mandurah for comparison.
+
+**Evidence.** Traffic changes around Bunbury differed by direction. Within retail networks, the size and direction of relative price changes depended on the reference outlet. These patterns describe pricing around the opening and leave the causal effect of the bypass unresolved.
+
 <a id="market-integration"></a>
 ### High-Speed Railway and Market Integration: Evidence from Vegetable Price Dispersion in China
 
