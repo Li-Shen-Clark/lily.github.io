@@ -15,7 +15,7 @@ These projects apply economic models and empirical methods to pricing, forecasti
 
 **Problem.** How can demand estimates inform pricing decisions when costs, inventory, and margins constrain the available choices?
 
-**Work.** The application uses 6.6 million raw Dominick's Finer Foods scanner records, yielding a cleaned panel of 4.65 million rows covering 486 UPCs, 93 stores, and 366 weeks. It combines a log-log fixed-effects demand model with price and promotion simulations, constrained profit optimization, and experimental validation plans.
+**Work.** The application uses 6.6 million raw Dominick's Finer Foods scanner records, yielding a cleaned panel of 4.65 million rows covering 486 unique cereal UPCs, 93 stores, and 366 weeks. It combines a log-log fixed-effects demand model with price and promotion simulations, constrained profit optimization, and experimental validation plans.
 
 **What it demonstrates.** Demand estimation, simulation, optimization, power analysis, and deployment of an interactive research application. The observational estimates support conditional scenarios; they are not experimental estimates of causal price response. A/B tests are proposed validation steps, and simulated gains are not measured business outcomes.
 

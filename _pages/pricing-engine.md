@@ -12,7 +12,7 @@ sitemap: true
 
 # Pricing and Promotion Decision Engine
 
-**A live, end-to-end pricing decision tool** built on 6.6 million rows of Dominick's Finer Foods scanner data (cleaned panel of 4.65 million rows, covering 486 UPCs, 93 stores, and 366 weeks). Translates academic counterfactual-simulation workflow into product-level pricing decisions.
+**A live, end-to-end pricing decision tool** built on 6.6 million rows of Dominick's Finer Foods scanner data (cleaned panel of 4.65 million rows, covering 486 unique cereal UPCs, 93 stores, and 366 weeks). Translates academic counterfactual-simulation workflow into product-level pricing decisions.
 
 ## 🚀 [Launch the Live App](https://pricing-promotion-decision-engine.streamlit.app/)
 

@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "Economist CV — Li Shen, Ph.D."
-excerpt: "Economist CV of Li Shen, Ph.D., covering economic research, applied projects, teaching, and technical experience."
+title: "Applied Economist Résumé — Li Shen, Ph.D."
+excerpt: "Li Shen’s applied economics research and projects in trade, market integration, pricing, and forecasting."
 permalink: /cv/
 author_profile: true
 hide_title: true
@@ -14,11 +14,9 @@ redirect_from:
 
 {% include base_path %}
 
-# Economist CV
+# Applied Economist Résumé
 
-- **[Download Economist CV (PDF)]({{ '/files/Li_Shen_CV_Economist_2026.pdf' | relative_url }})**
-
-This CV brings together my economic research, applied projects, teaching, and technical experience.
+**[Download my Applied Economist résumé (PDF)]({{ '/files/Li_Shen_Resume_Applied_Economist_2026.pdf' | relative_url }})**
 
 ## Contact
 
