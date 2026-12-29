@@ -17,13 +17,7 @@ I study how trade and market connections shape local economic outcomes. My resea
 
 With Kensuke Suzuki, Xiaocong Xu, and Junfu Zhang.
 
-**Research question.** How do export shocks affect regional income and consumer prices, and how does domestic integration redistribute their effects across regions?
-
-**Approach.** We develop a multisector quantitative spatial model with domestic trade, input-output linkages, labor mobility, and fixed housing supply. Holding equilibrium trade shares fixed, we derive closed-form nominal GDP and real-income multipliers and calibrate the model to China's 31 provinces.
-
-**Contribution.** A 5% increase in a province's manufacturing export cost reduces its real income by 0.26% on average, with nearly all benchmark real-income losses falling on the shocked province. Local nominal GDP multipliers vary almost fourfold. Reducing domestic trade costs one-third of the way toward free trade reduces the shocked province's real-income loss by 20% while leaving the sum of provincial real-income losses nearly unchanged. Integration thus mainly redistributes the loss across provinces.
-
-**My role.** Quantitative model development, structural parameter recovery, calibration-data work, and counterfactual analysis.
+**Abstract.** An adverse export shock lowers regional income and consumer prices, while domestic trade and input–output linkages transmit both across regions. We study these effects in a multisector quantitative spatial model with labor mobility and fixed housing supply. Holding equilibrium trade shares fixed, we derive closed-form nominal GDP and real-income multipliers. In a symmetric special case, we show that domestic integration shifts part of the real-income response from the shocked region to other regions without changing the national total. We calibrate the model to China’s 31 provinces and use real income to measure the spatial incidence of export shocks. A 5 percent increase in a province’s manufacturing export cost lowers its real income by 0.26 percent on average, and in the benchmark economy the overall real-income loss falls almost entirely on the shocked province. Local nominal GDP multipliers vary almost fourfold across provinces. Lowering domestic trade costs one-third of the way toward free trade reduces the shocked province’s real-income loss by 20 percent, but leaves the sum of provincial real-income losses almost unchanged. Integration thus mainly redistributes the loss across provinces.
 
 [Read the full paper (PDF) — December 26, 2026]({{ '/files/Li_Shen_Job_Market_Paper.pdf' | relative_url }})
 
