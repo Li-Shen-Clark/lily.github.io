@@ -70,10 +70,11 @@ redirect_from:
       </div>
       <div class="home-list">
         <article class="home-list__item">
-          <p class="home-list__meta">Job market paper · Joint research</p>
-          <h3><a href="{{ '/research/#local-multipliers' | relative_url }}">The Local Multiplier Effects of Trade</a></h3>
-          <p>Why do similar export shocks have different local effects? A quantitative spatial model connects regional production networks, service demand, and labor mobility.</p>
+          <p class="home-list__meta">Job market paper · Joint research · December 2026</p>
+          <h3><a href="{{ '/research/#local-multipliers' | relative_url }}">Local Multipliers, Price Adjustment, and the Spatial Incidence of Export Shocks</a></h3>
+          <p>A quantitative spatial model of China's 31 provinces shows how domestic integration redistributes real-income losses from export shocks across regions while leaving their aggregate magnitude nearly unchanged in the counterfactual.</p>
           <p>With Kensuke Suzuki, Xiaocong Xu, and Junfu Zhang.</p>
+          <a class="home-inline-link" href="{{ '/files/Li_Shen_Job_Market_Paper.pdf' | relative_url }}">Read the full paper (PDF)</a>
         </article>
         <article class="home-list__item">
           <p class="home-list__meta">Working paper</p>

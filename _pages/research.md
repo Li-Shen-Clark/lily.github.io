@@ -13,19 +13,19 @@ I study how trade and market connections shape local economic outcomes. My resea
 ## Job market paper
 
 <a id="local-multipliers"></a>
-### The Local Multiplier Effects of Trade: A Quantitative Analysis of China
+### Local Multipliers, Price Adjustment, and the Spatial Incidence of Export Shocks
 
 With Kensuke Suzuki, Xiaocong Xu, and Junfu Zhang.
 
-**Research question.** Why do export shocks generate different effects on output and employment across local economies?
+**Research question.** How do export shocks affect regional income and consumer prices, and how does domestic integration redistribute their effects across regions?
 
-**Approach.** We combine evidence on local export shocks with a multi-sector quantitative spatial model of 31 Chinese provinces. The model includes inter-provincial input-output linkages, non-tradable services, and labor mobility, and is calibrated using China's 2017 MRIO table, ICIO data, and Customs micro-data.
+**Approach.** We develop a multisector quantitative spatial model with domestic trade, input-output linkages, labor mobility, and fixed housing supply. Holding equilibrium trade shares fixed, we derive closed-form nominal GDP and real-income multipliers and calibrate the model to China's 31 provinces.
 
-**Contribution.** The analysis connects multiplier differences to domestic production networks and the intra-regional manufacturing trade share. Provincial export-GDP multipliers range from 0.30 to 1.02 in the model's counterfactual simulations. These are model-implied output responses; employment responses have different units and are reported separately.
+**Contribution.** A 5% increase in a province's manufacturing export cost reduces its real income by 0.26% on average, with nearly all benchmark real-income losses falling on the shocked province. Local nominal GDP multipliers vary almost fourfold. Reducing domestic trade costs one-third of the way toward free trade reduces the shocked province's real-income loss by 20% while leaving the sum of provincial real-income losses nearly unchanged. Integration thus mainly redistributes the loss across provinces.
 
 **My role.** Quantitative model development, structural parameter recovery, calibration-data work, and counterfactual analysis.
 
-[Read the abstract (PDF)]({{ '/files/JMP_Abstract.pdf' | relative_url }})
+[Read the full paper (PDF) — December 26, 2026]({{ '/files/Li_Shen_Job_Market_Paper.pdf' | relative_url }})
 
 ## Working papers and preprints
 
